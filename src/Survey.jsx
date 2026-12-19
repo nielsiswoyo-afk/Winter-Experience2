@@ -8,7 +8,7 @@ import {
 import { Burst, Celebrate } from "./Games";
 import { submitRating } from "./rating";
 
-/* The closing slide: "Do u enjoy this Christmas?" -> rating 1-10 -> thanks.
+/* The closing slide: "Did you enjoy having Christmas dinner with me?" -> rating 1-10 -> thanks.
    The whole area is data-game, so drags and taps here never change the slide, and the
    component never touches the music engine. Every timer is cleared on unmount. */
 
