@@ -2,7 +2,7 @@ import { useCallback, useEffect, useId, useLayoutEffect, useRef, useState } from
 
 /* -------------------------------------------------------------------------- */
 /* Optional mini-games. Every game is wrapped by <GameLayer>, which always     */
-/* shows a "Skip / Lihat Galeri" button. A game only calls onWin(); the        */
+/* shows a "Skip / Continue" button. A game only calls onWin(); the        */
 /* wrapper then reports onFinish(won) to the slide, which plays its own        */
 /* entrance animation. Games never touch the music engine.                     */
 /* Cleanup rule: every rAF, timer and listener is removed in the effect that   */
@@ -11,7 +11,7 @@ import { useCallback, useEffect, useId, useLayoutEffect, useRef, useState } from
 
 // All visitor-facing text of the games lives here.
 export const GAME_TEXT = {
-  skip: 'Skip / Lihat Galeri',
+  skip: 'Skip / Continue',
   crack: { title: 'Crack the ornament', hint: 'Tap the bauble 4 times' },
   frost: { title: 'Scratch the frost', hint: 'Rub with your finger or the mouse to uncover the photo', revealAll: 'Reveal All' },
   puzzle: { title: 'Polaroid snap', hint: 'Drag each photo back to its place, or tap it to snap it home' },
@@ -25,7 +25,7 @@ export const GAME_TEXT = {
     seconds: 30,
   },
   secretTitle: 'A little secret',
-  viewGallery: 'Lihat Galeri',
+  viewGallery: 'Continue Boo 😝',
 }
 
 const clamp = (v, a, b) => Math.min(b, Math.max(a, v))
