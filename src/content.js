@@ -396,8 +396,8 @@ export const DEFAULT_SETTINGS = {
   crossfade: 1.6,
   finaleEnabled: true,
   finaleQuestion: 'Do u enjoy this Christmas?',
-  finaleRating: 'Rate this Christmas experience \u2728',
-  finaleThanks: 'Thank you for rating {rating}/10! Merry Christmas \u{1F384}',
+  finaleRating: '	Rate Our 2026 Adventure ⭐ \u2728',
+  finaleThanks: 'Thank you for rating {rating}/10! Merry Christmas Boo! 💖 \u{1F384}',
   photoFx: true,
   snow: {
     enabled: true,
